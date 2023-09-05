@@ -4,10 +4,13 @@ There are multiple different number systems, base 10 which is what we are most u
 
 Ex - 
 
-**Base 10** \ 1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - 10
+**Base 10** 
+1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - 10
 
-**Base 2 (Binary)** \ 0001 - 0010 - 0011 - 0100 - 0101 - 0110 - 0111 - 1000 - 1001 - 1010
+**Base 2 (Binary)** 
+ 0001 - 0010 - 0011 - 0100 - 0101 - 0110 - 0111 - 1000 - 1001 - 1010
 
-**Base 8 (Octal)** \
+**Base 8 (Octal)** 
 
-**Base 16 (Hexadecimal)** \ 1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - a - b
+**Base 16 (Hexadecimal)** 
+1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - a - b
