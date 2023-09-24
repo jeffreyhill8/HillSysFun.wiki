@@ -1,5 +1,3 @@
-Fault Tolerance 
-
 Storage Devices Overview - \
 Storage devices hold the data that we don't want to lose on optical media, flash media, and magnetic media such as hard drives, some examples of what type of data you can save consist of photos, movies, PDFs, spreadsheets, word processing documents, as well as anything else you might want to save. \
 As well as all these physical storage devices you can also find storage devices over the internet such as the cloud, there are many companies such as Microsoft and amazon just to name a few that have there own cloud storage that may start off free and then if you want to save more high quantities of storage might be a few more dollars in the end. \
@@ -26,4 +24,6 @@ Cluster - The smallest amount of space reserved for one file and is made up of a
 Sector - Each track of a magnetic hard drives are separated into sectors normally each sector holds roughly 512 bytes. \
 Cylinder - The magnetic hard drive surface is metallic and has concentric circles which are each called tracks, theses tracks are numbered starting with the outermost track being 0, if there is one corresponding track on all surfaces of a hard drive it is considered a cylinder. 
 
-Fault Tolerance - 
+Fault Tolerance - \
+Fault Tolerance is the ability to continue functioning after a hardware or software issue \
+One good source of fault tolerance is through RAID, a RAID array can be implemented with hardware or software and allows reading and writing to multiple hard drives for larger storage areas, RAID gives both fault tolerance, as well as better performance for a computer.
