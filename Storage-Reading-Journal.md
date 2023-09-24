@@ -1,10 +1,8 @@
-Hard Drive Interfaces Overview \
-Hard Drive Preparation Overview (but ONLY look for the following definitions: cluster, sector, cylinder) \
 Fault Tolerance 
 
 Storage Devices Overview - \
 Storage devices hold the data that we don't want to lose on optical media, flash media, and magnetic media such as hard drives, some examples of what type of data you can save consist of photos, movies, PDFs, spreadsheets, word processing documents, as well as anything else you might want to save. \
-As well as all these physical storage devices you can also find storage devices over the internet such as the cloud, there are many companys such as Microsoft and amazon just to name a few that have there own cloud storage that may start off free and then if you want to save more high quantities of storage might be a few more dollars in the end. \
+As well as all these physical storage devices you can also find storage devices over the internet such as the cloud, there are many companies such as Microsoft and amazon just to name a few that have there own cloud storage that may start off free and then if you want to save more high quantities of storage might be a few more dollars in the end. \
 "In the cloud" is really just a ton of hard drives, servers, and other devices in a remote location somewhere. 
 
 Hard Drive Overview - \
@@ -24,6 +22,8 @@ Each hard drive system has to have a set of rules in order to operate, these rul
 The two major hard drive interfaces are integrated drive electronics (IDE) as well as Enhanced IDE (EIDE), there is also small computer system interface (SCSI), IDE is often used by home or office computers while SCSI is used more for network servers. 
 
 Hard Drive Preparation Overview - \
-Cluster - 
-Sector - 
-Cylinder - 
+Cluster - The smallest amount of space reserved for one file and is made up of a specific amount of sectors. \
+Sector - Each track of a magnetic hard drives are separated into sectors normally each sector holds roughly 512 bytes. \
+Cylinder - The magnetic hard drive surface is metallic and has concentric circles which are each called tracks, theses tracks are numbered starting with the outermost track being 0, if there is one corresponding track on all surfaces of a hard drive it is considered a cylinder. 
+
+Fault Tolerance - 
