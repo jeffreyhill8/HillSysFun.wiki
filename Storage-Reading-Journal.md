@@ -20,3 +20,10 @@ The way the drives actually write there data is also different between SSDs and 
 SSDs main drawback being there cost, compared to a hard drive an SSD is much more expensive as well as that each memory block of an SSD has a finite number of reads and writes.
 
 Hard Drive Interface Overview - \
+Each hard drive system has to have a set of rules in order to operate, these rules will end up specifying the number of heads on a drive, what commands the drive responds to, the number of devices supported, the cables used on the drive, etc. All of these rules make up the interface which ends up governing communications with the hard drive. \
+The two major hard drive interfaces are integrated drive electronics (IDE) as well as Enhanced IDE (EIDE), there is also small computer system interface (SCSI), IDE is often used by home or office computers while SCSI is used more for network servers. 
+
+Hard Drive Preparation Overview - \
+Cluster - 
+Sector - 
+Cylinder - 
