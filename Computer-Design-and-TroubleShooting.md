@@ -2,7 +2,7 @@ This reading went in quite a lot of depth about specific computer components, wh
 
 After talking about the different systems that could use different components it focused on specific components themselves. 
 
-Things to Keep in Mind When Choosing Motherboard: \
+Things to Keep in Mind When Choosing Motherboard: 
 - Motherboard form factor 
 - Chipset 
 - Whether CPU is included 
@@ -14,7 +14,7 @@ Things to Keep in Mind When Choosing Motherboard: \
 - Number and type of I/O ports 
 - Traditional BIOS or UEFI 
 
-Things to Keep in Mind When Choosing Power Supply: \
+Things to Keep in Mind When Choosing Power Supply: 
 - Quietness 
 - Mean time between failures 
 - Wattage for the 12-volt line 
@@ -34,3 +34,5 @@ Things to Look for in New Case:
 - Number and type of accessible drive bays including internal or external 
 - outside texture and design 
 - Ability to lock case panels to deter entry
+
+After talking about the more important internal components of any system it also goes more into the more subsystems that goes into these systems such as storage, audio, display, or even mobile components for systems. For each one it labels there necessity from within the system, what they are good at, and exactly why they are needing in order for a computer/system to perform. 
