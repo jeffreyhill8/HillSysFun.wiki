@@ -46,7 +46,7 @@ Step 3. Test the theory to determine the cause \
 Step 4. Establish a plan of action to resolve the problem and implement the solution \
 Step 5. Verify full system functionality and, if applicable, implement preventive measures\
 Step 6. Document findings, actions, and outcomes \
-These are the six steps of troubleshooting \
+These are the six steps of troubleshooting 
 
 Identify the Problem Guidelines:
 - Don't assume anything 
