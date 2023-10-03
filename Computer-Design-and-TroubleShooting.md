@@ -2,7 +2,7 @@ This reading went in quite a lot of depth about specific computer components, wh
 
 After talking about the different systems that could use different components it focused on specific components themselves. 
 
-Things to Keep in Mind When Choosing Motherboard: 
+**Things to Keep in Mind When Choosing Motherboard:** 
 - Motherboard form factor 
 - Chipset 
 - Whether CPU is included 
@@ -14,7 +14,7 @@ Things to Keep in Mind When Choosing Motherboard:
 - Number and type of I/O ports 
 - Traditional BIOS or UEFI 
 
-Things to Keep in Mind When Choosing Power Supply: 
+**Things to Keep in Mind When Choosing Power Supply:** 
 - Quietness 
 - Mean time between failures 
 - Wattage for the 12-volt line 
@@ -24,7 +24,7 @@ Things to Keep in Mind When Choosing Power Supply:
 - Warranty 
 - Overvoltage, overcurrent, under voltage, and short-circuit protection 
 
-Things to Look for in New Case: 
+**Things to Look for in New Case:** 
 - size 
 - Number and type of front panel ports 
 - Number and placement of fans 
@@ -36,3 +36,14 @@ Things to Look for in New Case:
 - Ability to lock case panels to deter entry
 
 After talking about the more important internal components of any system it also goes more into the more subsystems that goes into these systems such as storage, audio, display, or even mobile components for systems. For each one it labels there necessity from within the system, what they are good at, and exactly why they are needing in order for a computer/system to perform. 
+
+**Troubleshooting**
+
+Troubleshooting a computer is the act of returning the computer to a functional state in a quickly, efficiently, professional, and helpful manner. A company loses a lot of money even if a single system is down at any given moment so the IT technicians job is to make sure to fix any problems a computer might have before the company loses too much money. They do this with six simple steps. 
+Step 1. Identify the Problem 
+Step 2. Establish a theory of probable cause (question the obvious) 
+Step 3. Test the theory to determine the cause 
+Step 4. Establish a plan of action to resolve the problem and implement the solution 
+Step 5. Verify full system functionality and, if applicable, implement preventive measures
+Step 6. Document findings, actions, and outcomes
+These are the six steps of troubleshooting 
