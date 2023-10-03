@@ -3,34 +3,34 @@ This reading went in quite a lot of depth about specific computer components, wh
 After talking about the different systems that could use different components it focused on specific components themselves. 
 
 Things to Keep in Mind When Choosing Motherboard: \
-- Motherboard form factor \
-- Chipset \
-- Whether CPU is included \
-- CPU cooling \
-- CPU size \
-- Socket size \
-- Nanotechnology used \
-- RAM \
-- Number and type of I/O ports \
+- Motherboard form factor 
+- Chipset 
+- Whether CPU is included 
+- CPU cooling 
+- CPU size 
+- Socket size 
+- Nanotechnology used 
+- RAM 
+- Number and type of I/O ports 
 - Traditional BIOS or UEFI 
 
 Things to Keep in Mind When Choosing Power Supply: \
-- Quietness \
-- Mean time between failures \
-- Wattage for the 12-volt line \
-- Form Factor \
-- Enough power cables for video card \
-- Number and type of power cables \
-- Warranty \
+- Quietness 
+- Mean time between failures 
+- Wattage for the 12-volt line 
+- Form Factor 
+- Enough power cables for video card 
+- Number and type of power cables 
+- Warranty 
 - Overvoltage, overcurrent, under voltage, and short-circuit protection 
 
-Things to Look for in New Case: \
-- size \
-- Number and type of front panel ports \
-- Number and placement of fans \
-- Cable management \
-- Ease of cover removal \
-- Number of expansion slots \
-- Number and type of accessible drive bays including internal or external \
-- outside texture and design \
-- Ability to lock case panels to deter entry 
+Things to Look for in New Case: 
+- size 
+- Number and type of front panel ports 
+- Number and placement of fans 
+- Cable management 
+- Ease of cover removal 
+- Number of expansion slots 
+- Number and type of accessible drive bays including internal or external 
+- outside texture and design 
+- Ability to lock case panels to deter entry
