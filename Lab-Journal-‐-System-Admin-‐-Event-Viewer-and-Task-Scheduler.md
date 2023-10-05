@@ -1,5 +1,5 @@
-**1. Explain how someone might use the Task Scheduler maliciously.**
+**1. Explain how someone might use the Task Scheduler maliciously.** \
 Adversaries can use task scheduler in many ways in order to do malicious stuff on your software. One thing that someone with malicious intent is able to do using task schedule is that they can schedule specific tasks on your computer without even needed elevated privileges as well as copy programs to the users startup location. As well as all that one of the biggest reasons adversaries use task schedule is that you really can't turn it off on you computer, there are constantly stuff being run in order to backup, and check the health of your computer so there is no real way of turning it off. With this being this way its a great way for an adversary to be able to conduct many malicious activities without anyone even giving it a second thought. 
 
-**2.How might the Event Viewer be useful when investigating a security incident?**
+**2.How might the Event Viewer be useful when investigating a security incident?** \
 Event viewer is able to give you quite a lot of information about any specific event. Some information you are able to gather includes the username of the individual, the date and time the event occurred, the computer, source, etc. In all you can gather a lot of information just by looking at the event log and looking into the security event. Once the information is gathered you can use it in order to solve the case to the best of your ability. 
