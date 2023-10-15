@@ -1,4 +1,4 @@
-**Networking Overview - ** \
+**Networking Overview -** \
 Networks are all around us, they are two or more devices that have the capability to communicate with one another as well as share resources. Networks allow computer users to share files, browse the internet, share printers, modems, or scanners and more. Some examples of Networks surrounding us include. 
 - Telephone Networks 
 - Air Traffic Control Network 
@@ -6,10 +6,10 @@ Networks are all around us, they are two or more devices that have the capabilit
 - Network of roads and interstates 
 - Etc. 
 
-**Network Topologies - ** \
+**Network Topologies -** \
 A network topology is the way that the network is wired. There are numerous different types of network topologies, these include star topology, extended star topology, hierarchical topology, ring topology, bus topology, and mesh topology. For some bigger businesses and networks they also use a combination of different topologies for a single network so you may end up mismatching them. For a star topology every computer is wired into the switch or hub, if any computer fails then the network will stay up but if the hub or switch fails then the entire network will go down. Ethernet star topologies are the most common type of LAN network. 
 
-**The OSI Model - ** \
+**The OSI Model - **\
 The OSI model is a model for network communication created by the international organization for standardization. \
 Layer 1 - Physical - How the different transmission media are arranged and interconnected \
 Layer 2 - Data Link - How network devices that use different languages communicate with one another \
