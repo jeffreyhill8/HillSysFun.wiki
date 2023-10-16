@@ -21,6 +21,11 @@ Layer 7 - Application \
 Each layer of the OSI model uses the layers below it other than the physical layer which is at the bottom. They are able to give function to one another which means if a layer such as the network layer was gonna function it is going to use the data link layer to help in accomplishing its goals and same goes with all of the other Layers in the OSI model. For each layer that it goes up more and more data is going to be found and more data is going to be usable. 
 
 The TCP/IP Model - 
+Transmission Control Protocol/Internet Protocol is the protocol suite used in networks today. It is the most common network protocol and is required when accessing the Internet. The TCP/IP protocol suite is the standard protocol for most companies and homes and consists of protocols such as the TCP protocol, IP protocol, Dynamic Host Configuration protocol, File Transfer Protocol, as well as Hypertext Transfer Protocol, as a couple of examples. Instead of the seven layers that the OSI model has, the TCP/IP protocol has only 4 layers. These four layers consist of Application, Transport, Internet, and Network Access \
+Application - TCP/IP-based application layer protocols format data specific for the purpose. \
+Transport - Add port numbers in the header, so the computer can identify which application sends the data. \
+Internet - Sometimes called the internetwork layer, IP is the most common internet layer protocol \
+Network Access - Defines how to format the data for the type of network used 
 
 Network Addressing - 
 
